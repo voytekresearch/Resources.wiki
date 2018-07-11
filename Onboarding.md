@@ -1,5 +1,3 @@
-# Onboarding
-
 How to get started with the Voytek lab.
 
 ## Initial Set Up
@@ -7,7 +5,7 @@ How to get started with the Voytek lab.
 #### Lab Communication
 
 The lab uses two main communication channels: 
-- Slack, which is basically a chat-room app, and an e-mail listserve
+- Slack, which is basically a chat-room app
 - An e-mail listserve for everyone in the lab
 
 You can request access to both by sending an e-mail to voyteklab@gmail.com. You can also ask any lab member to invite you to the Slack channel. 
