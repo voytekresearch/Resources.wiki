@@ -35,7 +35,7 @@ Before you are able to print a poster, you need to have a **printing account**. 
 2. Log into the lab computer with your UCSD username and password
 3. Log into [UCSD remote printing](https://sdacs.ucsd.edu/accttools-cgi-bin/rpauth.cgi) using the printing account information that was emailed to you.
     - Choose the cplot printer according to the size and paper you want (e.g. cplot1_sg36 DesignJet T1000ps in apm-1426)
-    - It is a good idea to first test printing using the "np" (no print) printers (e.g. cplot1_np DesignJet T1000ps in apm-1426) so you won't be charged but can make sure that the poster would come out looking right.
+    - It is a good idea to first test printing using the "np" (no print) printers (e.g. cplot1_np DesignJet T1000ps in apm-1426) so you won't be charged but can make sure that the poster would come out looking right. Be sure to select the appropriate np printer for your poster size or else the preview will be cut off. 
 4. Open the pdf in Adobe Acrobat Reader.
 5. File > Print. Choose the printer HP Designjet T1100ps (print.ucsd.edu)
 6. Select 'Actual size"
