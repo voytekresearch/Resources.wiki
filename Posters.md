@@ -30,7 +30,7 @@ UCSD ACMS services offers cheap and pretty quick poster printing, which is usual
 Before you are able to print a poster, you need to have a **printing account**. The login will be something like ‘cg42sc’ and the pw is in an email you received. If you don’t have a login, then Brad can add you to the lab printing account via a quick email to ACMS, more details here: http://acms.ucsd.edu/info/recharge.html 
 
 
-## Poster printing steps
+## How to print a poster
 1. On your personal computer, make a poster with the desired dimensions (either length or width must be 36" or 42") and save as pdf.
 2. Log into the lab computer with your UCSD username and password
 3. Log into [UCSD remote printing](https://sdacs.ucsd.edu/accttools-cgi-bin/rpauth.cgi) using the printing account information that was emailed to you.
