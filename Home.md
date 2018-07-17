@@ -8,6 +8,9 @@ New to the lab? Find out what you need to do and know to get started. - [link](h
 ## External Resources
 Helpful links to materials outside the lab for coding, signal analysis, data science, etc. - [link](https://github.com/voytekresearch/Resources/wiki/External-Resources)
 
+## Coding
+If you will be writing code with the VoytekLab, please check out our Coding Standard Operating Procedures. - [link](https://github.com/voytekresearch/Resources/wiki/Coding)
+
 ## Posters
 Basic how-to for constructing and printing posters for conferences. - [link](https://github.com/voytekresearch/Resources/wiki/Posters)
 
