@@ -9,7 +9,7 @@ Need to make a poster for a conference? The Voytek Lab and UCSD have resources t
 - Don't overcrowd things - leave some space for things to 'breathe'
 
 ## Poster templates
-The Voytek Lab has several pre-made templates for constructing posters. These templates can be found on the Voytek Lab Google Drive in "posters >> templates".
+The Voytek Lab has several pre-made templates for constructing posters. These templates can be found in the [repository](https://github.com/voytekresearch/Resources/tree/master/Posters/Templates) or on the Voytek Lab Google Drive in "posters >> templates".
 The following formats are available:
 - Adobe Illustrator (.ai)
 - Encapsulated PostScript (.eps)
