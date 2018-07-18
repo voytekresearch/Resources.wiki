@@ -12,7 +12,14 @@ You can request access to both by sending an e-mail to voyteklab@gmail.com. You 
 
 #### Keys
 
-To get a code to the SSRB door, a Voytek Lab person will email lock-request@cogsci.ucsd.edu with the name, email, and undergraduate or graduate status of the person. 
+To get a code to the SSRB door, ask a lab member to send an email to cogsci-lockrequest@ucsd.edu with the following information:
+
+- Subject: Door Code Request
+- Include:
+     - Person's First/Last Name and UCSD email address
+     - Affiliation (Student/Lab Assistant/Visitor)
+     - Room number or Lab name
+     - When the code should expire
 
 To get a key to Social Sciences Research Building SSRB, contact the cog sci admin, Natalie at nguaring@ucsd.edu telling her you're rotating in the Voytek lab (SSRB 213) and are in what grad program. You'll need to bring $15 exact cash deposit to her office (Cog Sci Building 145) to get the key.
 
@@ -24,7 +31,7 @@ CITI training:
 - Go to: www.citiprogram.org and create an account 
 - Complete the Social & Behavioral Research Basic/Refresher Course 
 
-HIPAA 
+HIPAA: 
 - Go to: https://irb.ucsd.edu/hipaatutorial/login.shtml
 - Enter your information and complete the tutorial
 
