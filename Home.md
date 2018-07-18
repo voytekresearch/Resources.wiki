@@ -6,8 +6,8 @@ A source of helpful information for research and being a part of the lab. Each r
 If you are just joining the lab, start with the [onboarding](https://github.com/voytekresearch/Resources/wiki/Onboarding) page. After that, check out our list of useful [external resources](https://github.com/voytekresearch/Resources/wiki/External-Resources).
 
 ## Coding
-If you will be writing code with the VoytekLab, please check out our Coding Standard Operating Procedures. - [link](https://github.com/voytekresearch/Resources/wiki/Coding)
+If you will be writing code with the VoytekLab, please check out our [Coding Standard Operating Procedures](https://github.com/voytekresearch/Resources/wiki/Coding).
 
 ## Posters
-Basic how-to for constructing and printing posters for conferences. - [link](https://github.com/voytekresearch/Resources/wiki/Posters)
+Need a poster for a conference? To learn how to construct and print, check out our [Posters](https://github.com/voytekresearch/Resources/wiki/Posters) page. Poster templates are available [here](https://github.com/voytekresearch/Resources/tree/master/Posters/Templates).
 
