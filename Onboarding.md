@@ -52,7 +52,7 @@ For Matlab, if you are a UCSD student, you should be able to download Matlab wit
 
 [Voytek Lab website](http://voyteklab.com), including [publications](http://voyteklab.com/publications/).
 
-Familiarize yourself with our [public code](https://github.com/voytekresearch/VoytekLab), and [projects in progress](https://github.com/voytekresearch/VoytekLabPrivate).
+Familiarize yourself with our [public code](https://github.com/voytekresearch/VoytekLab), and [projects in progress](https://github.com/voytekresearch/VoytekLabPrivate). All essential repositories and resources are public so you won't need to be added to anything. However, if you want to get involved with lab code, just talk to the project lead.
 
 The lab has internal [tutorials](https://github.com/voytekresearch/tutorials) for common electrophysiological analyses, as well as dedicated [tutorials](https://github.com/voytekresearch/neurodsp/tree/master/tutorials) in [neurodsp](https://github.com/voytekresearch/neurodsp), our main neural time-series analysis package.
 
