@@ -84,7 +84,8 @@ between LPA and RPA. Use a marker the draw a cross on the scalp to locate throug
 * [ ] Thank the subject for participating. They are free to leave whenever after this point.
 * [ ] Disconnect the EEG electrodes from the control box. The plug ends up to the boxes should be put into the white ActiCap bag.
     * [ ] Take the cap and electrodes to the sink. Clean them both thoroughly
-    * [ ] Use the toothbrushes to clean up the electrodes and the holes in the cap • The cap must never be wrung out - don’t do anything that can stretch it
+    * [ ] Use the toothbrushes to clean up the electrodes and the holes in the cap
+    * [ ] The cap must never be wrung out - don’t do anything that can stretch it
 * [ ] In the EEG room, unplug all the connections. The EEG equipment should be arranged neatly on the desk to the right of the presentation screen.
 * [ ]  Once clean, the electrodes should be hung up neatly. Make sure to hang them in a way that water can’t trickle down into the connectors or boxes
 * [ ] The cap should be laid out so it can dry. If it needs to be dried quickly for another experiment, the hair dryer can be used, but only with cold air.
