@@ -34,7 +34,12 @@ Before you are able to print a poster, you need to have a **printing account**. 
 1. On your personal computer, make a poster with the desired dimensions (either length or width must be 36" or 42") and save as pdf.
 2. Log into the lab computer with your UCSD username and password
 3. Log into [UCSD remote printing](https://sdacs.ucsd.edu/accttools-cgi-bin/rpauth.cgi) using the printing account information that was emailed to you.
-    - Choose the cplot printer according to the size and paper you want (e.g. cplot1_sg36 DesignJet T1000ps in apm-1426)
+    - Choose the cplot printer according to the size and paper you want (e.g. cplot1_sg36 DesignJet T1000ps in apm-1426). Cplot printers are coded with the following:
+        - sg = semi-gloss paper
+        - hg = high-gloss paper
+        - co = non-glossy coated paper
+        - 42 = 42-inch size
+        - 36 = 36-inch size
     - It is a good idea to first test printing using the "np" (no print) printers (e.g. cplot1_np DesignJet T1000ps in apm-1426) so you won't be charged but can make sure that the poster would come out looking right. Be sure to select the appropriate np printer for your poster size or else the preview will be cut off. 
 4. Open the pdf in Adobe Acrobat Reader.
 5. File > Print. Choose the printer HP Designjet T1100ps (print.ucsd.edu)
@@ -47,7 +52,7 @@ Before you are able to print a poster, you need to have a **printing account**. 
 9. Check if your poster made it into the [print queue](http://cplot.ucsd.edu/lp-cgi-bin/checkqueue.cgi).
     - If you did a test print, check the [np42 queue](http://ieng9.ucsd.edu/~lp/cplot1_np42/?C=M;O=D) for 42" posters or the [np36 queue](http://ieng9.ucsd.edu/~lp/cplot1_np/?C=M;O=D) for 36" posters.
     - You should be able to find your username at the top of the list and click on it to see a preview of your poster and how much it would cost
-    - Heads up: The mint green color on the lab poster design template looks neon green in the test print preview. Don't panic, this is normal. Just check to make sure sizing looks good and you should be set to print
+    - Heads up: Some of the colors might look strange in the test print preview (e.g. mint green looks neon). Don't panic, this is normal. Just check to make sure sizing looks good and you should be set to print
 
 You can find further instructions here: https://acms.ucsd.edu/services/printing/posters/win-pdf.html
 
