@@ -47,6 +47,7 @@ Before you are able to print a poster, you need to have a **printing account**. 
 9. Check if your poster made it into the [print queue](http://cplot.ucsd.edu/lp-cgi-bin/checkqueue.cgi).
     - If you did a test print, check the [np42 queue](http://ieng9.ucsd.edu/~lp/cplot1_np42/?C=M;O=D) for 42" posters or the [np36 queue](http://ieng9.ucsd.edu/~lp/cplot1_np/?C=M;O=D) for 36" posters.
     - You should be able to find your username at the top of the list and click on it to see a preview of your poster and how much it would cost
+    - Heads up: The mint green color on the lab poster design template looks neon green in the test print preview. Don't panic, this is normal. Just check to make sure sizing looks good and you should be set to print
 
 You can find further instructions here: https://acms.ucsd.edu/services/printing/posters/win-pdf.html
 
