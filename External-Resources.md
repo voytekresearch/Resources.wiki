@@ -8,6 +8,8 @@ For learning Python, [Jake Vanderplas](https://github.com/jakevdp) has a lot of 
 
 For improving programming skills, Codecademy's [python](https://www.codecademy.com/learn/learn-python) and [git](https://www.codecademy.com/learn/learn-git) courses are great (and free!).
 
+UCSD course [COGS18: Introduction to Python](https://cogs18.github.io/intro/). This course was created by Voytek Lab grad student Tom Donoghue and goes over some fundamentals of Python. The course includes assignments and projects for extra practice. 
+
 ## Digital Signal Processing (DSP)
 Digital Signal Processing (DSP) is a large component of analyzing time series data, and a large part of what the lab does. If you want to learn a bit more about DSP, there is a great [Interactive Guide](https://jackschaedler.github.io/circles-sines-signals/) and there is also a freely available textbook, [DSP for Scientists and Engineers](http://www.dspguide.com/pdfbook.htm).
 
