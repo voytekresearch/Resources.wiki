@@ -12,41 +12,7 @@ You can request access to both by sending an e-mail to voyteklab@gmail.com. You 
 
 #### Keys
 
-To get a code to the SSRB door, ask a lab member to send an email to cogsci-lockrequest@ucsd.edu with the following format:
-
-    Subject: Door PIN Code Request    
-
-    Hello,
-
-    Please provide door access codes for the following person(s).
-
-        First and Last Name:
-        UCSD email address:
-        Status (i.e. staff volunteer, CogSci grad student, CogSci employee, etc):
-        If UCSD student, please provide PID number:
-        Need door access to (building and room number): 
-        End Date of Access (if unknown, please provide your best estimate):
-
-    Thank you,
-    (name)
-
-
-If you need a key to the main building or to a specific office in the SSRB, ask a lab member to send an email to cogsci-lockrequest@ucsd.edu with the following format:
-
-    Subject: Key Request    
-
-    Hello,
-
-    Please provide a key for the following person(s).
-
-        First and Last Name: 
-        UCSD email address: 
-        Status (i.e. staff volunteer, CogSci grad student, CogSci employee, etc): 
-        If UCSD student, please provide PID number: 
-        Need door access to (building and room number):
-
-    Thank you,
-    (name)
+To get a code or key to the SSRB door submit the form [here](https://cogsci.ucsd.edu/about/facilities.html). Note, the rooms you'll need access to are #213, #218, and #219.
 
 #### Ethics requirements:
 
