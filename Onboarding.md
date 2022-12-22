@@ -12,7 +12,7 @@ You can request access to both by sending an e-mail to voyteklab@gmail.com. You 
 
 #### Keys
 
-To get a code or key to the SSRB door submit the form [here](https://cogsci.ucsd.edu/about/facilities.html). Note, the rooms you'll need access to are #213, #218, and #219.
+Currently there is a universal key to the CSB 213 lab. However, once the keypad is installed, you should be able to get a code by submitting the form [here](https://cogsci.ucsd.edu/about/facilities.html).
 
 #### Ethics requirements:
 
@@ -28,15 +28,11 @@ HIPAA:
 
 Once you have completed these trainings, you should e-mail the certificates to voyteklab@gmail.com
 
-#### Software Licenses
-
-For Matlab, if you are a UCSD student, you should be able to download Matlab with a working license [here](https://matlab.ucsd.edu/student.html). Otherwise, send an email to sscf-cogsci@ucsd.edu and tell them you want a MATLAB license for working in Brad's lab
-
 ## Lab Resources and Projects
 
 [Voytek Lab website](http://voyteklab.com), including [publications](http://voyteklab.com/publications).
 
-Familiarize yourself with our [public code](https://github.com/voytekresearch/VoytekLab), and [projects in progress](https://github.com/voytekresearch/VoytekLabPrivate). All essential repositories and resources are public so you won't need to be added to anything. However, if you want to get involved with lab code, just talk to the project lead.
+Familiarize yourself with our [public code](https://github.com/voytekresearch/VoytekLab). All essential repositories and resources are public so you won't need to be added to anything. However, if you want to get involved with lab code, just talk to the project lead.
 
 The lab has internal [tutorials](https://github.com/voytekresearch/tutorials) for common electrophysiological analyses, as well as dedicated [tutorials](https://github.com/voytekresearch/neurodsp/tree/master/tutorials) in [neurodsp](https://github.com/voytekresearch/neurodsp), our main neural time-series analysis package.
 
