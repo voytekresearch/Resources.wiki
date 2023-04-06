@@ -49,6 +49,10 @@ For Windows: (anyone out here?)
 
 Login information is the same as UCSD active directory (AD) login.
 
+## Making a personal development plan
+
+If you're just getting started in the lab, you may find it helpful to build a Personal Development Plan with your graduate student mentor. You can use [this template](https://docs.google.com/document/d/1zEiMX5XLJTQ5nZaZTxIW-bJaxliiLrKvXxm6LE6iPC4/edit?usp=sharing) and adjust it for your specific training objectives and projects.
+
 ## End Message
 
 Lastly, there are a lot of great people working on a lot of exciting projects in this lab and you are highly encouraged to ask them about what they're working on. Everybody here is very friendly and likes to talk about what they're doing. Also, don't let yourself be intimidated by science. It's normal to be very, very confused in a computational and theoretical neuroscience lab. Don't hesitate to ask questions if you are confused and if you're working on a big project, try not to feel overwhelmed and take it one step at a time.
