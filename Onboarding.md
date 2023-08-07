@@ -12,7 +12,7 @@ You can request access to both by sending an e-mail to voyteklab@gmail.com. You 
 
 #### Keys
 
-Currently there is a universal key to the CSB 213 lab. However, once the keypad is installed, you should be able to get a code by submitting the form [here](https://cogsci.ucsd.edu/about/facilities.html).
+You can get a code to the CSB 213 lab by submitting the form [here](https://cogsci.ucsd.edu/about/facilities.html).
 
 #### Ethics requirements:
 
