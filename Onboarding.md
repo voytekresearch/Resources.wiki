@@ -20,11 +20,10 @@ To work with human data you must complete two tutorials below. Email the pdf res
 
 CITI training:
 - Go to: www.citiprogram.org and create an account 
-- Complete the Social & Behavioral Research Basic/Refresher Course 
-
-HIPAA: 
-- Go to: https://irb.ucsd.edu/hipaatutorial/login.shtml
-- Enter your information and complete the tutorial
+- Complete the following courses:
+  - Social & Behavioral Research Basic/Refresher Course
+  - GCP – Social and Behavioral Research Best Practices for Clinical Research
+  - HIPAA Research Privacy
 
 Once you have completed these trainings, you should e-mail the certificates to voyteklab@gmail.com
 
