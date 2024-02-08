@@ -4,7 +4,7 @@ The below is from Cogsci finance admin, Courtney Chung <cec031@ucsd.edu>.
 
 * Receipts = Refer to policy below.
 * Funding source = 
-* Student Certification for Business-Related Travel = You & your advisor need to complete/sign the attached form.
+* Student Certification for Business-Related Travel = You & your advisor need to complete/sign the [Certification Form (PDF)](https://github.com/voytekresearch/Resources/blob/master/Travel/Student%20Certification%20for%20Business-Related%20Travel.pdf).
 * Trip Info
 * Business Travel Start/End Dates = 
 * Origin Location (City, State) = 
@@ -30,9 +30,9 @@ The below is from Cogsci finance admin, Courtney Chung <cec031@ucsd.edu>.
   * Note: Flight credit, fees for early check in, priority boarding, seat selection, insurance are not reimbursable. Register for insurance by following the "All other sources" instructions at the bottom of [this page](https://blink.ucsd.edu/travel/external/insurance.html)
  * If including personal travel with your business trip, provide documentation of comparable airfare. The traveler needs to compare what they would've spent if they stayed for only the business portion of the trip versus the actual flights including personal travel. Whichever cost is lower, that is how much the traveler will be reimbursed.
           
-
-
-
+* Here are some examples of when comparable airfare would be required
+  * Example 1: Traveler is going to a conference from 1/11 and returning on 1/14, but would like to stay until 1/17 as personal travel. When booking the airfare from 1/11-1/17, a comparable quote must be found for 1/11-1/14 (as if the traveler did not take personal travel). The lesser amount between the actual expenses and the comparable is reimbursable.
+  * Example 2: Traveler travels from San Diego on 1/11 to Dallas for a conference. After the conference, the traveler flies to Denver on 1/14 for personal travel. They then fly from Denver to San Diego on 1/17. When booking the airfare, a comparable quote must be found for a flight from San Diego - Dallas on 1/11 and Dallas - San Diego on 1/14 (as if the traveler did not take personal travel). The lesser amount between the actual expenses and the comparable is reimbursable.
 
 * Ground transportation - Rideshare (Uber, Lyft), Bus, Train
   * Provide receipts
@@ -47,7 +47,7 @@ The below is from Cogsci finance admin, Courtney Chung <cec031@ucsd.edu>.
 * Feel free to explore travel policy [here](https://blink.ucsd.edu/travel/travel-policy/index.html)
 * All travel expenses will be processed at the end of the trip. Submit to me via email within 30 days of the trip end date.
 * Please save/provide all original receipts. 
-* The "Trip Expenses Template" can be used to help organize expenses.
+* The [Trip Expenses Template (excel)](https://github.com/voytekresearch/Resources/blob/master/Travel/Trip%20Expenses%20Template.xltx) can be used to help organize expenses.
 
 **Using a Travel & Entertainment Card (T&E) or Procurement Card (Pcard)**
 * Generally, T&E cards should only be used for the cardholder's expenses.
