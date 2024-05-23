@@ -33,20 +33,9 @@ Once you have completed these trainings, you should e-mail the certificates to v
 
 Familiarize yourself with our [public code](https://github.com/voytekresearch/VoytekLab). All essential repositories and resources are public so you won't need to be added to anything. However, if you want to get involved with lab code, just talk to the project lead.
 
-The lab has internal [tutorials](https://github.com/voytekresearch/tutorials) for common electrophysiological analyses, as well as dedicated [tutorials](https://github.com/voytekresearch/neurodsp/tree/master/tutorials) in [neurodsp](https://github.com/voytekresearch/neurodsp), our main neural time-series analysis package.
-
-The lab also builds specialized analysis software for analyzing neural electrophysiology, including our package "fitting oscillations and one-over-f", or "fooof", which also has detailed [tutorials](https://github.com/voytekresearch/fooof/blob/master/tutorial/01-ModelDescription.ipynb).
+The lab has comprehensive [tutorials](https://github.com/voytekresearch/spr) that we created for a workshop we ran at the 2023 and 2024 Society for Psychophysiological Research conference. These tutorials show you how to use the lab's neural data analyses tools. These include analysis software for analyzing neural electrophysiology, including our "specparam" (spectral parameterization) package which also has detailed [tutorials](https://github.com/voytekresearch/fooof/blob/master/tutorial/01-ModelDescription.ipynb).
 
 The lab also uses a shared [Google Drive](https://drive.google.com/folderview?id=0B9R6DF7z7yLbfmFFX3p5NmY4OXozcENmOE5NemJtcm5TTC1DRFllelVTTVI1WkFLQktzUlE&usp=sharing) for sharing some documents. Ask a lab member for access if you need it. 
-
-Logging into SDSC-hosted network storage:
-
-For Mac: Finder > Go > Connect to Server (or Cmd+K)
-Server address: smb://ps-074.sdsc.edu/voyteklab
-
-For Windows: (anyone out here?)
-
-Login information is the same as UCSD active directory (AD) login.
 
 ## Making a personal development plan
 
