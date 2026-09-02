@@ -1,4 +1,4 @@
-### These instructions are specific to editing the [members page](https://voyteklab.com/members) of the [Voytek Lab website](https://voyteklab.com/):
+## These instructions are specific to editing the [members page](https://voyteklab.com/members) of the [Voytek Lab website](https://voyteklab.com/):
 
 **1.	Make sure you have been added to the [voytekresearch](https://github.com/voytekresearch) organization on GitHub**
 
