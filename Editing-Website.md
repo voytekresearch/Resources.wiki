@@ -34,47 +34,45 @@ Scroll to the bottom of the list of PhD Students
 
 Copy the template below, paste it in under the last existing student, and fill in your details:
 
+<hr style="border: 1px solid;">
 
-`<hr style="border: 1px solid;">`
+<div class="grid">
 
-`<div class="grid">`
+  <div class="col-1-2">
 
-  `<div class="col-1-2">`
+    <div class="content">
 
-    `<div class="content">`
+      <p class="member">
 
-      `<p class="member">`
+        <span style="font-size: 20px; font-weight:bold">PhD Student</span><br>
 
-        `<span style="font-size: 20px; font-weight:bold">PhD Student</span><br>`
+        <span>
 
-        `<span>`
+          First Last<br>
 
-          `First Last<br>`
+          (<a href="mailto:yourusername@ucsd.edu">email</a> | <a href='https://github.com/yourusername/'>github</a>)<br>
 
-          `(<a href="mailto:yourusername@ucsd.edu">email</a> | <a href='https://github.com/yourusername/'>github</a>)<br>`
+          <img src="{{'/assets/images/members/YourPhoto.jpg' | relative_url }}" width="200" height="200">
 
-          `<img src="{{'/assets/images/members/YourPhoto.jpg' | relative_url }}" width="200" height="200">`
+        </span>
 
-        `</span>`
+      </p>
 
-      `</p>`
+    </div>
 
-    `</div>`
+  </div>
 
-  `</div>`
+  <div class="col-1-2">
 
-  `<div class="col-1-2">`
+    <div class="content">
 
-    `<div class="content">`
+      <p style="text-align: justify; font-size: 16px">Your blurb goes here. Two to five sentences about your research interests, your background, and what brought you to the Voytek Lab.</p>
 
-      `<p style="text-align: justify; font-size: 16px">Your blurb goes here. Two to five sentences about your research interests, your background, and what brought you to the Voytek Lab.</p>`
+    </div>
 
-    `</div>`
+  </div>
 
-  `</div>`
-
-`</div>`
-
+</div>
 
 **What to change:**
 
