@@ -1,73 +1,76 @@
-These instructions are specific to editing the [members page](https://voyteklab.com/members) of the [Voytek Lab website](https://voyteklab.com/):
+### These instructions are specific to editing the [members page](https://voyteklab.com/members) of the [Voytek Lab website](https://voyteklab.com/):
 
 1.	Make sure you have been added to the [voytekresearch](https://github.com/voytekresearch) organization on GitHub
 
-1.	Ask Brad to add you if you are not currently a member of the organization
+	Ask Brad to add you if you are not currently a member of the organization
 
 2.	Get the repo onto your local device:
 
-1.	If this is your first time, clone it. Open a terminal, cd into wherever you keep your projects, and run:
+If this is your first time, clone it. Open a terminal, cd into wherever you keep your projects, and run:
 
-git clone https://github.com/voytekresearch/voytekresearch.git
+`git clone https://github.com/voytekresearch/voytekresearch.git`
 
-cd voytekresearch
+`cd voytekresearch`
 
-2.	If you already have a local copy, cd into it and pull the latest version so you are not editing an old file:
+If you already have a local copy, cd into it and pull the latest version so you are not editing an old file:
 
-cd voytekresearch
+`cd voytekresearch`
 
-git pull
+`git pull`
 
-     3.    Add your headshot
+3. Add your headshot:
 
-1.	Save your photo into voytekresearch/assets/images/members/
-2.	Use a square-ish image (it displays at 200×200) and a simple filename with no spaces — e.g. Liz.jpg. 
+Save your photo into `voytekresearch/assets/images/members/`
 
-    4.     Add your blurb to members.md
+Use a square-ish image (it displays at 200×200) and a simple filename with no spaces — e.g. Liz.jpg. 
 
-1.	Open voytekresearch/_pages/members.md in a text editor
-2.	Scroll to the bottom of the list of PhD Students 
-3.	Copy the template below, paste it in under the last existing student, and fill in your details:
+4. Add your blurb to members.md:
 
-<hr style="border: 1px solid;">
+Open voytekresearch/_pages/members.md in a text editor
 
-<div class="grid">
+Scroll to the bottom of the list of PhD Students 
 
-  <div class="col-1-2">
+Copy the template below, paste it in under the last existing student, and fill in your details:
 
-    <div class="content">
+`<hr style="border: 1px solid;">`
 
-      <p class="member">
+`<div class="grid">`
 
-        <span style="font-size: 20px; font-weight:bold">PhD Student</span><br>
+  `<div class="col-1-2">`
 
-        <span>
+    `<div class="content">`
 
-          First Last<br>
+      `<p class="member">`
 
-          (<a href="mailto:yourusername@ucsd.edu">email</a> | <a href='https://github.com/yourusername/'>github</a>)<br>
+        `<span style="font-size: 20px; font-weight:bold">PhD Student</span><br>`
 
-          <img src="{{'/assets/images/members/YourPhoto.jpg' | relative_url }}" width="200" height="200">
+        `<span>`
 
-        </span>
+          `First Last<br>`
 
-      </p>
+          `(<a href="mailto:yourusername@ucsd.edu">email</a> | <a href='https://github.com/yourusername/'>github</a>)<br>`
 
-    </div>
+          `<img src="{{'/assets/images/members/YourPhoto.jpg' | relative_url }}" width="200" height="200">`
 
-  </div>
+        `</span>`
 
-  <div class="col-1-2">
+      `</p>`
 
-    <div class="content">
+    `</div>`
 
-      <p style="text-align: justify; font-size: 16px">Your blurb goes here. Two to five sentences about your research interests, your background, and what brought you to the Voytek Lab.</p>
+  `</div>`
 
-    </div>
+  `<div class="col-1-2">`
 
-  </div>
+    `<div class="content">`
 
-</div>
+      `<p style="text-align: justify; font-size: 16px">Your blurb goes here. Two to five sentences about your research interests, your background, and what brought you to the Voytek Lab.</p>`
+
+    `</div>`
+
+  `</div>`
+
+`</div>`
 
 What to change:
 
@@ -77,29 +80,28 @@ What to change:
 -	YourPhoto.jpg → the exact filename you saved in step 3 (capitalization and extension must match)
 -	The blurb paragraph → your bio
 
-4. Adding more links (optional): the links live inside the ( ... ) separated by |. Add or remove them following the same pattern. Common ones:
 
-<a href="https://yourwebsite.com/">website</a>
+Adding more links (optional): the links live inside the ( ... ) separated by |. Add or remove them following the same pattern. Common ones:
 
-<a href="https://scholar.google.com/citations?user=YOURID">scholar</a>
+`<a href="https://yourwebsite.com/">website</a>`
 
-<a href="https://www.linkedin.com/in/yourhandle/">linkedin</a>
+`<a href="https://scholar.google.com/citations?user=YOURID">scholar</a>`
 
-If you have no links at all, you can delete the entire (<a ...>email</a> | ...)<br> line — see Blanca's and Trevor's entries for examples with no links.
+`<a href="https://www.linkedin.com/in/yourhandle/">linkedin</a>`
 
-     5.   Commit and push your changes
+If you have no links at all, you can delete the entire (_<a ...>email</a> | ...)<br> line_ — see Blanca's and Trevor's entries for examples with no links.
 
-git add _pages/members.md assets/images/members/YourPhoto.jpg
+5. Commit and push your changes:
 
-git commit -m "Add [Your Name] to members page"
+_git add _pages/members.md assets/images/members/YourPhoto.jpg_
 
-git push
+_git commit -m "Add [Your Name] to members page"_
 
-1.	If you made a branch in step 2c, the first push will print a command to set the upstream — copy/paste and run it (git push --set-upstream origin add-yourname), then open a pull request on GitHub and merge it into main. Changes only go live once they're on main.
-2.	If you committed directly to main, the plain git push is all you need.
+_git push_
 
-2.	Wait for the site to rebuild, then check your changes
 
-1.	The site is built by GitHub Pages, which automatically rebuilds every time main changes. You don't need to do anything to trigger it.
-2.	The rebuild usually takes 1–3 minutes (occasionally up to ~10). You can watch it under the Actions tab of the [voytekresearch repo](https://github.com/voytekresearch/voytekresearch) — a green check means it finished.
-3.	Your entry should now appear. If the text shows but the photo is a broken-image icon, the src filename in your <img> tag doesn't exactly match the file you added — double-check spelling, capitalization, and extension (.jpg vs .JPG vs .jpeg).
+If you made a branch in step 2c, the first push will print a command to set the upstream — copy/paste and run it (git push --set-upstream origin add-yourname), then open a pull request on GitHub and merge it into main. Changes only go live once they're on main. If you committed directly to main, the plain git push is all you need.
+
+Wait for the site to rebuild, then check your changes. The site is built by GitHub Pages, which automatically rebuilds every time main changes. You don't need to do anything to trigger it. The rebuild usually takes 1–3 minutes (occasionally up to ~10). You can watch it under the Actions tab of the [voytekresearch repo](https://github.com/voytekresearch/voytekresearch) — a green check means it finished.
+
+Your entry should now appear. If the text shows but the photo is a broken-image icon, the src filename in your <img> tag doesn't exactly match the file you added — double-check spelling, capitalization, and extension (.jpg vs .JPG vs .jpeg).
