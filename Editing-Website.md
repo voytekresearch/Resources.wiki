@@ -1,11 +1,11 @@
-## These instructions are specific to editing the [members page](https://voyteklab.com/members) of the [Voytek Lab website](https://voyteklab.com/):
+These instructions are specific to editing the [members page](https://voyteklab.com/members) of the [Voytek Lab website](https://voyteklab.com/):
 
-### **1.	Make sure you have been added to the [voytekresearch](https://github.com/voytekresearch) organization on GitHub**
+**1.	Make sure you have been added to the [voytekresearch](https://github.com/voytekresearch) organization on GitHub**
 
 Ask Brad to add you if you are not currently a member of the organization
 
 
-### **2.	Get the repo onto your local device:**
+**2.	Get the repo onto your local device:**
 
 If this is your first time, clone it. Open a terminal, cd into wherever you keep your projects, and run:
 
@@ -20,13 +20,13 @@ If you already have a local copy, cd into it and pull the latest version so you 
 `git pull`
 
 
-### **3. Add your headshot:**
+**3. Add your headshot:**
 
 Save your photo into `voytekresearch/assets/images/members/`
 
 Use a square-ish image (it displays at 200×200) and a simple filename with no spaces — e.g. Liz.jpg. 
 
-### **4. Add your blurb to members.md:**
+**4. Add your blurb to members.md:**
 
 Open voytekresearch/_pages/members.md in a text editor
 
@@ -94,7 +94,7 @@ Adding more links (optional): the links live inside the ( ... ) separated by |. 
 If you have no links at all, you can delete the entire (`_<a ...>email</a> | ...)<br>` line_ — see Blanca's and Trevor's entries for examples with no links.
 
 
-### **5. Commit and push your changes:**
+**5. Commit and push your changes:**
 
 `git add _pages/members.md assets/images/members/YourPhoto.jpg`
 
