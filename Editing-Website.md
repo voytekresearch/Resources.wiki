@@ -2,37 +2,37 @@
 
 **1.	Make sure you have been added to the [voytekresearch](https://github.com/voytekresearch) organization on GitHub**
 
-	Ask Brad to add you if you are not currently a member of the organization
+Ask Brad to add you if you are not currently a member of the organization
 
 
 **2.	Get the repo onto your local device:**
 
-        If this is your first time, clone it. Open a terminal, cd into wherever you keep your projects, and run:
+If this is your first time, clone it. Open a terminal, cd into wherever you keep your projects, and run:
 
-                `git clone https://github.com/voytekresearch/voytekresearch.git`
+`git clone https://github.com/voytekresearch/voytekresearch.git`
 
-                `cd voytekresearch`
+`cd voytekresearch`
 
-        If you already have a local copy, cd into it and pull the latest version so you are not editing an old file:
+If you already have a local copy, cd into it and pull the latest version so you are not editing an old file:
 
-                `cd voytekresearch`
+`cd voytekresearch`
 
-                `git pull`
+`git pull`
 
 
 **3. Add your headshot:**
 
-        Save your photo into `voytekresearch/assets/images/members/`
+Save your photo into `voytekresearch/assets/images/members/`
 
-                 Use a square-ish image (it displays at 200×200) and a simple filename with no spaces — e.g. Liz.jpg. 
+Use a square-ish image (it displays at 200×200) and a simple filename with no spaces — e.g. Liz.jpg. 
 
 **4. Add your blurb to members.md:**
 
-        Open voytekresearch/_pages/members.md in a text editor
+Open voytekresearch/_pages/members.md in a text editor
 
-                 Scroll to the bottom of the list of PhD Students 
+Scroll to the bottom of the list of PhD Students 
 
-                 Copy the template below, paste it in under the last existing student, and fill in your details:
+Copy the template below, paste it in under the last existing student, and fill in your details:
 
 
 <hr style="border: 1px solid;">
@@ -87,21 +87,21 @@
 
 Adding more links (optional): the links live inside the ( ... ) separated by |. Add or remove them following the same pattern. Common ones:
 
-        `<a href="https://yourwebsite.com/">website</a>`
+`<a href="https://yourwebsite.com/">website</a>`
 
-        `<a href="https://scholar.google.com/citations?user=YOURID">scholar</a>`
+`<a href="https://scholar.google.com/citations?user=YOURID">scholar</a>`
 
-        `<a href="https://www.linkedin.com/in/yourhandle/">linkedin</a>`
+`<a href="https://www.linkedin.com/in/yourhandle/">linkedin</a>`
 
-If you have no links at all, you can delete the entire (_<a ...>email</a> | ...)<br> line_ — see Blanca's and Trevor's entries for examples with no links.
+If you have no links at all, you can delete the entire (`_<a ...>email</a> | ...)<br>` line_ — see Blanca's and Trevor's entries for examples with no links.
 
 **5. Commit and push your changes:**
 
-     `   git add _pages/members.md assets/images/members/YourPhoto.jpg`
+`git add _pages/members.md assets/images/members/YourPhoto.jpg`
 
-        `git commit -m "Add [Your Name] to members page"`
+`git commit -m "Add [Your Name] to members page"`
 
-        `git push`
+`git push`
 
 
 If you made a branch in step 2c, the first push will print a command to set the upstream — copy/paste and run it (git push --set-upstream origin add-yourname), then open a pull request on GitHub and merge it into main. Changes only go live once they're on main. If you committed directly to main, the plain git push is all you need.
