@@ -1,8 +1,7 @@
-**What to send to Cielo (crodriguezperez@ucsd.edu)**
+**What to send to Cielo (crodriguezperez@ucsd.edu) within 30 days of trip end**
 
 * Student Certification for Business-Related Travel = You & your advisor need to complete/sign the [Certification Form (PDF)](https://github.com/voytekresearch/Resources/blob/master/Travel/Student%20Certification%20for%20Business-Related%20Travel.pdf).
 * [Travel Expenses Spreadsheet](https://github.com/voytekresearch/Resources/blob/325966097f6b84ba27cf5066c5bf02d50f3ae9d6/Travel/Trip%20Expenses%20Template.xltx) 
-
 
 **Travel policy/reimbursement information:**
 * Lodging
@@ -28,15 +27,14 @@
 
 **Notes:**
 * Feel free to explore travel policy [here](https://blink.ucsd.edu/travel/travel-policy/index.html)
-* All travel expenses will be processed at the end of the trip. Submit required materials to Cielo within 30 days of the trip end date.
 * Please save/provide all original receipts (except food purchases < $25). 
 
 **Using a Travel & Entertainment Card (T&E) or Procurement Card (Pcard)**
-* Generally, T&E cards should only be used for the cardholder's expenses.
-* However, a T&E card can be used to pay for other people's expenses when the situation is deemed group travel.
-  * Group travel requires 3 or more travelers and the group leader would have to be a UCSD employee, a cardholder, and present on the trip.
-  * Otherwise, lab members would need to pay for expenses on their own and request reimbursement after the trip.
-  * In non-group travel, lab members would need to book flights/make purchases separately from each other. 
-* Pcards _**cannot be used for travel or event-related expenses**_.
-  * The only time a pcard should be used for conference-related expenses are for memberships, and for registrations for virtual attendance or if no travel expenses will be incurred. Otherwise, a T&E card should be used instead.
-* If you're ever unsure about whether something can be charged to your pcard or T&E card, feel free to ask me and I can help clarify.
+* The lab has 2 cards:
+  * **Travel (T&E) card:** for airfare, housing, and conference registration only.
+  * **Pcard:** for equipment, membership fees, etc.
+* The Pcard _**cannot be used for travel or event-related expenses**_, including abstract and registration fees. For conferences, it can only be used for membership fees.
+* Any other expenses that don't fall under either card (e.g., meals, ground transportation) should be paid out of pocket and submitted for reimbursement after the trip.
+  * You can also apply for your own T&E card. Cielo is happy to help you with the application.
+* If you need access to the lab's cards, reach out to one of the senior graduate students.
+* If you have any questions about what can be charged to either card, please reach out to Cielo.
