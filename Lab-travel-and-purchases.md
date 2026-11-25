@@ -3,6 +3,7 @@
 * Student Certification for Business-Related Travel = You & your advisor need to complete/sign the [Certification Form (PDF)](https://github.com/voytekresearch/Resources/blob/master/Travel/Student%20Certification%20for%20Business-Related%20Travel.pdf).
 * [Travel Expenses Spreadsheet](https://github.com/voytekresearch/Resources/blob/325966097f6b84ba27cf5066c5bf02d50f3ae9d6/Travel/Trip%20Expenses%20Template.xltx) 
 
+
 **Travel policy/reimbursement information:**
 * Lodging
   * If staying at a hotel, we will need the hotel folio (the final itemized receipt) after your stay - please request a copy at check-out
